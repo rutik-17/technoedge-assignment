@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Registration Form</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="images/final-logo.png" alt="">
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="#">Industry</a>
+                <a href="#">Insights</a>
+                <a href="#">About</a>
+                <a href="contact-form.html" target="/">Contact</a>
+            </nav>
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+    </header>
+    <div class="breadcrumb">Home > Contact > Contact Form</div>
+    
+    <div class="form-container">
+        <h2>Registration Form</h2>
+        <form id="registrationForm" action="submit.php" method="POST" onclick="return showPopup()">
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mobile">Mobile Number:</label>
+            <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required>
+
+            <label for="state">State:</label>
+            <select id="state" name="state" required>
+                <option value="">--Select State--</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Goa">Goa</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Gujarat">Gujarat</option>
+                <option value="Kerala">Kerala</option>
+            </select>
+
+            <label>Gender:</label>
+            <div class="gender-options">
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+            </div>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <!-- <div id="popup" class="popup">Form submitted successfully.</div> -->
+    </div>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Popular Categories</h4>
+                <ul>
+                    <li><a href="#">IT & Telecom</a></li>
+                    <li><a href="#">Consumer Goods</a></li>
+                    <li><a href="#">Chemical Materials</a></li>
+                    <li><a href="#">Pharma & Healthcare</a></li>
+                    <li><a href="#">Machinery & Equipment’s</a></li>
+                    <li><a href="#">Food and Beverages</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Payment Modes</h4>
+                <div class="payment-modes">
+                    <img src="images/visa.png" alt="Visa" />
+                    <img src="Assests/paypal.png" alt="PayPal" />
+                    <img src="Assests/g-pay.png" alt="GPay" />
+                    <img src="Assests/i-pay.png" alt="Apple Pay" />
+                    <img src="Assests/btc.png" alt="Bitcoin" />
+                    <img src="Assests/master-card.png" alt="Mastercard" />
+                </div>
+
+                <h4>Follow us at</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column contact">
+                <h4>Reach us at</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Survey No.204, 3rd Floor Dhananjay Complex, near Kapil Malhar,
+                    Society, Baner, Pune, Maharashtra 411045</p>
+                <p><i class="fas fa-phone-alt"></i> +1-518-618-1030</p>
+                <p><i class="fas fa-envelope"></i> sales@consegicbusinessintelligence.org</p>
+                <p><i class="fab fa-linkedin"></i> consegicreports.in</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2023 Rubix Group Ltd. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
